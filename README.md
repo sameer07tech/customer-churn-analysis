@@ -187,3 +187,6 @@ Interested in Data Analytics, Python, SQL, Data Visualization and Machine Learni
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository!
+## 📄 Project Report
+
+[View Customer Churn Analysis Report](customer_churn_analysis_report.pdf)
