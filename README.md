@@ -110,14 +110,21 @@ These findings indicate patterns worth investigating further. They do not establ
 - Investigate customer satisfaction and reasons for cancellation.
 - Design retention strategies based on customer behavior.
 
+
 ## 📊 Project Visualizations
 
-The project includes visualizations for:
+### 1. Customer Churn Distribution
+![Churn Distribution](visualizations/churn_distribution.png)
 
-- Customer Churn Distribution
-- Subscription Type Analysis
-- Monthly Charges Analysis
-- Customer Support Ticket Analysis
+### 2. Subscription Type Analysis
+![Subscription Analysis](visualizations/subscription_analysis.png)
+
+### 3. Monthly Charges Analysis
+![Monthly Charges](visualizations/monthly_charges.png)
+
+### 4. Customer Support Ticket Analysis
+![Support Tickets](visualizations/support_tickets.png)
+
 
 See the `visualizations/` folder for the generated charts.
 
